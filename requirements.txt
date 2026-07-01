@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy[asyncio]
+asyncpg
+elasticsearch>=8.15,<9
+aiohttp
+python-multipart
+pytest
+pytest-asyncio
+httpx
+ruff
